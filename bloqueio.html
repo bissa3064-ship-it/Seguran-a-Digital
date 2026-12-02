@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lock Guardião - Anti Furto</title>
+<link rel="stylesheet" href="style.css">
+<style>
+</style>
+</head>
+<body>
+<div class="card" style="max-width:400px">
+  <div id="lockscreen">
+    <h2>🔒 Samsung S9 - Bloqueado</h2>
+    <p><span id="led"></span><span id="statusCam">Iniciando câmera anti-furto...</span></p>
+    <p id="contador">Tentativas: 0 / 3</p>
+    <p id="hora" style="color:#888;font-size:12px"></p>
+    <input type="password" id="senha" placeholder="••••" maxlength="20">
+    <button id="btnDesbloquear">Desbloquear</button>
+    <p style="font-size:11px;color:#666;margin-top:10px">Senha teste: 1234<br>Erre 3x para testar foto automática</p>
+    <div id="intruso"></div>
+  </div>
+
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+
+  <a href="dashboard.html"><button style="background:#00ff00;color:#000">📊 Ver Dashboard Wazuh</button></a>
+  <a href="index.html"><button style="background:#222;color:#0f0;border:1px solid #0f0">⬅ HOME</button></a>
+  <footer>Módulo DeviceAdmin - 3 falhas = foto</footer>
+</div>
+<script src="bloqueio.js"></script>
+</body>
+</html>

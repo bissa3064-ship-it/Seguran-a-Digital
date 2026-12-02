@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wazuh Android</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+</style>
+</head>
+<body>
+<div class="card" style="max-width:500px">
+  <h1>📊 Wazuh- Segurança GB</h1>
+  <p id="live" style="color:#0f0">● LIVE - Monitorando em tempo real</p>
+
+  <div class="grid">
+    <div class="box"><h3 id="totalFalhas">0</h3><small>Falhas de Login</small></div>
+    <div class="box"><h3 id="totalOk">0</h3><small>Logins OK</small></div>
+    <div class="box"><h3 id="totalFotos">0</h3><small>Fotos Intruso</small></div>
+    <div class="box"><h3 id="bateria">--</h3><small>Bateria</small></div>
+  </div>
+
+  <h3>📝 Logs em Tempo Real</h3>
+  <table id="tabelaLogs"><tr><th>Hora</th><th>Evento</th><th>Detalhe</th></tr></table>
+
+  <h3>📸 Fotos de Intrusos (3 falhas)</h3>
+  <div id="galeriaFotos"></div>
+
+  <button type="reset">🗑️limpar</button>
+  <a href="bloqueio.html"><button>🔒 Ir para Tela de Bloqueio Teste</button></a>
+  <a href="index.html"><button style="background:#222;color:#0f0;border:1px solid #0f0">⬅ Home</button></a>
+</div>
+<script src="dashboard.js"></script>
+</body>
+</html>

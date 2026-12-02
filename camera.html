@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Câmera</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h1>📷 Módulo Câmera</h1>
+  <p id="status">Aguardando permissão</p>
+  <video id="video" autoplay playsinline style="width:100%;border:2px solid #0f0;border-radius:12px;background:#000"></video>
+  <canvas id="canvas" style="display:none"></canvas>
+  <button id="btnIniciar">1. Pedir Permissão</button>
+  <button id="btnFoto">2. Tirar Foto</button>
+  <button id="btnAuto">3. Automática 5s [OFF]</button>
+  <div id="galeria"></div>
+  <a href="index.html"><button style="background:#222;color:#0f0;border:1px solid #0f0">⬅ Voltar</button></a>
+</div>
+<script src="camera.js"></script>
+</body>
+</html>
