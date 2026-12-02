@@ -1,0 +1,26 @@
+body { background:#0a0a0a; color:#00ff00; font-family: monospace; display:flex; justify-content:center; padding:20px; }
+.card { background:#111; border:1px solid #00ff00; border-radius:12px; padding:20px; max-width:400px; width:100%; box-shadow:0 0 20px #00ff0088; }
+h1 { text-align:center; }
+.info p { background:#000; padding:8px; border-radius:6px; margin:5px 0; }
+button { width:100%; padding:12px; margin-top:10px; background:#00ff00; color:#000; border:none; border-radius:8px; font-weight:bold; cursor:pointer; }
+button:hover { background:#00cc00; }
+footer { margin-top:20px; font-size:11px; text-align:center; opacity:0.6; }
+.grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+.box{background:#000; border:1px solid #00ff00; border-radius:8px; padding:10px; text-align:center;}
+.box h3{margin:0; font-size:28px; color:#00ff00;}
+table{width:100%; font-size:11px; background:#000; border-collapse:collapse; margin-top:10px;}
+td,th{border:1px solid #333; padding:6px; text-align:left;}
+th{color:#00ff00;}
+.foto-log img{width:100%; border-radius:8px; border:1px solid red;}
+
+#lockscreen{background:#000;padding:25px;border-radius:20px;text-align:center;border:2px solid #333}
+#lockscreen.bloqueada{border-color:red;box-shadow:0 0 20px red}
+#lockscreen.liberada{border-color:#00ff00;box-shadow:0 0 20px #00ff00}
+input[type=password]{font-size:26px;letter-spacing:12px;text-align:center;width:85%;padding:12px;background:#111;color:#fff;border:1px solid #444;border-radius:10px}
+#contador{font-size:16px;margin:12px 0;font-weight:bold}
+#contador.alerta{color:red;animation:shake 0.3s infinite}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+video,canvas{display:none}
+#intruso img{width:100%;border:2px solid red;border-radius:12px;margin-top:10px}
+#led{width:12px;height:12px;background:red;border-radius:50%;display:inline-block;margin-right:6px}
+#led.on{background:#00ff00;box-shadow:0 0 10px #00ff00}
